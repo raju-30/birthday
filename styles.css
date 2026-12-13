@@ -928,7 +928,9 @@ body.finale-mode .grid-overlay {
 
 .loot-photo-wrap {
   position: relative;
-  width: 100%;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
   border-radius: 12px;
   overflow: hidden;
   background: #020617;
@@ -941,8 +943,7 @@ body.finale-mode .grid-overlay {
   width: auto;
   max-width: 100%;
   height: auto;
-  max-height: 280px;
-  margin: 0 auto;
+  max-height: 360px;
   object-fit: contain;
   display: block;
 }

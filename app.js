@@ -1195,11 +1195,7 @@
           card.classList.remove('opening');
           card.classList.add('opened');
           card.innerHTML =
-            '<div class="loot-photo-wrap" style="aspect-ratio:' +
-            box.width +
-            ' / ' +
-            box.height +
-            ';">' +
+            '<div class="loot-photo-wrap">' +
             '  <img src="' +
             escapeHtml(box.url) +
             '" alt="' +
